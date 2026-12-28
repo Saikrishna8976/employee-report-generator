@@ -1,0 +1,4 @@
+Department: HR
+Employee Count: 3
+Total Salary: 196000.00
+Average Salary: 65333.33

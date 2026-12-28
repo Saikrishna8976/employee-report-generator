@@ -1,0 +1,5 @@
+2026-12-24 16:42:51 [main] INFO  org.example.Main - Starting Employee Report Generator
+2026-12-24 16:43:18 [main] INFO  o.e.service.EmployeeImportService - Starting employee import
+2026-12-24 16:43:18 [main] INFO  org.example.util.EmployeeCsvReader - Parsed 10 employee records
+2026-12-24 16:43:18 [main] INFO  o.e.service.EmployeeImportService - Processed 10 employees for import
+2026-12-24 16:43:33 [main] INFO  org.example.Main - Application stopped
