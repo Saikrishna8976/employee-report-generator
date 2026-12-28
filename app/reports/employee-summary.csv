@@ -1,0 +1,4 @@
+Department,EmployeeCount,TotalSalary,AverageSalary
+"Finance",3,233000.00,77666.67
+"HR",3,196000.00,65333.33
+"IT",4,337000.00,84250.00

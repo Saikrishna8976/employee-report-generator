@@ -1,0 +1,4 @@
+Department: IT
+Employee Count: 4
+Total Salary: 337000.00
+Average Salary: 84250.00

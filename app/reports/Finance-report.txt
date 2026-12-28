@@ -1,0 +1,4 @@
+Department: Finance
+Employee Count: 3
+Total Salary: 233000.00
+Average Salary: 77666.67

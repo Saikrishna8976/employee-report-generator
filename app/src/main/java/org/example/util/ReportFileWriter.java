@@ -41,6 +41,11 @@ public class ReportFileWriter {
         writeFile(file, report.toString());
     }
 
+    /**
+     * Writes a summary CSV report for all departments.
+     * @param reports
+     * @param directory
+     */
     public void writeSummaryReport(
             List<DepartmentReport> reports, Path directory) {
 
